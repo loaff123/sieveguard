@@ -1,0 +1,2 @@
+Feasible cost witness [31, 27, 12, 30, -2400] 265050
+AssertionError: (4, [0, 0, 0, 0, -2400], [62, 45, 52, 36, 1000000], [0, 0, 0, 0, -1], [1950, 2600, 2200, 3600, 0], 265050, 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)')

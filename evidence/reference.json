@@ -1,0 +1,1 @@
+{"allocations": 3739, "endpoint_scenarios": 301789, "mismatches": 0, "models": 240, "rows": 1200, "rows_below_guard": 476, "rows_exact_guard": 152, "rows_outside_limits": 335, "rows_tied_before_tuple": 150, "seed": 213227}

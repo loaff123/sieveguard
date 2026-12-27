@@ -1,0 +1,2524 @@
+{
+  "seed": 178206,
+  "node": "v24.22.3",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "rssKiB": 58620,
+  "summary": {
+    "centralPass": 11,
+    "centralRescue": 19,
+    "cheaperThanPassingCentre": 11,
+    "initialPass": 44,
+    "unchangedPass": 0,
+    "rescued": 30,
+    "stillShort": 18,
+    "faster": 46,
+    "ms": 540.658,
+    "plainMs": 1074.237,
+    "recipes": 974810,
+    "leaves": 61213
+  },
+  "example": {
+    "id": -1,
+    "recipes": 73782,
+    "centralGap": 4800,
+    "centralCost": 245950,
+    "centralMs": 29.013,
+    "centralCounts": [
+      33,
+      19,
+      29,
+      19
+    ],
+    "units": 100,
+    "n": 4,
+    "leaves": 16546,
+    "visited": 32992,
+    "ms": 37.381,
+    "plainMs": 75.495,
+    "nominalCost": 219300,
+    "nominalGap": 0,
+    "afterDrift": 17700,
+    "robustGap": 0,
+    "robustCost": 247050,
+    "counts": [
+      39,
+      8,
+      29,
+      24
+    ],
+    "gapByK": [
+      0,
+      0,
+      4100,
+      4900,
+      4900
+    ]
+  },
+  "stress": [
+    {
+      "id": 100,
+      "units": 100,
+      "n": 5,
+      "recipes": 4598126,
+      "leaves": 16239,
+      "visited": 3513207,
+      "ms": 2586.768,
+      "nominalCost": 253577,
+      "nominalGap": 0,
+      "afterDrift": 12540,
+      "robustGap": 0,
+      "robustCost": 264336,
+      "counts": [
+        39,
+        0,
+        45,
+        13,
+        3
+      ],
+      "gapByK": [
+        0,
+        0,
+        322,
+        722,
+        1054,
+        1054
+      ]
+    },
+    {
+      "id": 101,
+      "units": 50,
+      "n": 6,
+      "recipes": 3478761,
+      "leaves": 685,
+      "visited": 2218185,
+      "ms": 1303.557,
+      "nominalCost": 97005,
+      "nominalGap": 0,
+      "afterDrift": 5750,
+      "robustGap": 0,
+      "robustCost": 106575,
+      "counts": [
+        0,
+        3,
+        16,
+        10,
+        20,
+        1
+      ],
+      "gapByK": [
+        0,
+        0,
+        276,
+        1202,
+        1326,
+        1518,
+        1586
+      ]
+    },
+    {
+      "id": 102,
+      "units": 100,
+      "n": 5,
+      "recipes": 4598126,
+      "leaves": 10131,
+      "visited": 18996,
+      "ms": 35.646,
+      "nominalCost": 200000,
+      "nominalGap": 0,
+      "afterDrift": 0,
+      "robustGap": 0,
+      "robustCost": 200000,
+      "counts": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 103,
+      "units": 50,
+      "n": 6,
+      "recipes": 3478761,
+      "leaves": 1771,
+      "visited": 233569,
+      "ms": 136.963,
+      "nominalCost": 97000,
+      "nominalGap": 0,
+      "afterDrift": 7620,
+      "robustGap": 2568,
+      "robustCost": 99662,
+      "counts": [
+        20,
+        2,
+        16,
+        12,
+        0,
+        0
+      ],
+      "gapByK": [
+        0,
+        2568,
+        4426,
+        4426,
+        4426,
+        4452,
+        4452
+      ]
+    },
+    {
+      "id": 104,
+      "units": 53,
+      "n": 6,
+      "recipes": 4582116,
+      "leaves": 469,
+      "visited": 6776,
+      "ms": 10.02,
+      "nominalCost": 100700,
+      "nominalGap": 0,
+      "afterDrift": 0,
+      "robustGap": 0,
+      "robustCost": 100700,
+      "counts": [
+        53,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": 60,
+      "recipes": 24794,
+      "centralGap": 0,
+      "centralCost": 183808,
+      "centralMs": 4.888,
+      "centralCounts": [
+        21,
+        10,
+        17,
+        10
+      ],
+      "units": 58,
+      "n": 4,
+      "leaves": 2922,
+      "visited": 4745,
+      "ms": 4.288,
+      "plainMs": 19.721,
+      "nominalCost": 174912,
+      "nominalGap": 0,
+      "afterDrift": 0,
+      "robustGap": 0,
+      "robustCost": 174912,
+      "counts": [
+        13,
+        26,
+        6,
+        13
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 61,
+      "recipes": 19278,
+      "centralGap": 0,
+      "centralCost": 67121,
+      "centralMs": 21.122,
+      "centralCounts": [
+        10,
+        1,
+        8,
+        6,
+        4
+      ],
+      "units": 29,
+      "n": 5,
+      "leaves": 3,
+      "visited": 97,
+      "ms": 6.895,
+      "plainMs": 19.509,
+      "nominalCost": 53341,
+      "nominalGap": 0,
+      "afterDrift": 5700,
+      "robustGap": 0,
+      "robustCost": 53391,
+      "counts": [
+        0,
+        1,
+        3,
+        1,
+        24
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 62,
+      "recipes": 28690,
+      "centralGap": 800,
+      "centralCost": 157831,
+      "centralMs": 6.593,
+      "centralCounts": [
+        19,
+        11,
+        17,
+        11
+      ],
+      "units": 58,
+      "n": 4,
+      "leaves": 448,
+      "visited": 8995,
+      "ms": 6.527,
+      "plainMs": 24.321,
+      "nominalCost": 130750,
+      "nominalGap": 0,
+      "afterDrift": 0,
+      "robustGap": 0,
+      "robustCost": 130750,
+      "counts": [
+        24,
+        10,
+        2,
+        22
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 63,
+      "recipes": 8609,
+      "centralGap": 0,
+      "centralCost": 65487,
+      "centralMs": 2.564,
+      "centralCounts": [
+        9,
+        4,
+        2,
+        5,
+        4
+      ],
+      "units": 24,
+      "n": 5,
+      "leaves": 130,
+      "visited": 1567,
+      "ms": 2.496,
+      "plainMs": 10.16,
+      "nominalCost": 57062,
+      "nominalGap": 0,
+      "afterDrift": 7100,
+      "robustGap": 0,
+      "robustCost": 57877,
+      "counts": [
+        5,
+        1,
+        2,
+        0,
+        16
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 64,
+      "recipes": 27059,
+      "centralGap": 0,
+      "centralCost": 156510,
+      "centralMs": 4.254,
+      "centralCounts": [
+        18,
+        11,
+        17,
+        11
+      ],
+      "units": 57,
+      "n": 4,
+      "leaves": 428,
+      "visited": 4957,
+      "ms": 4.487,
+      "plainMs": 30.521,
+      "nominalCost": 136508,
+      "nominalGap": 0,
+      "afterDrift": 0,
+      "robustGap": 0,
+      "robustCost": 136508,
+      "counts": [
+        12,
+        24,
+        1,
+        20
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 65,
+      "recipes": 12650,
+      "centralGap": 0,
+      "centralCost": 66595,
+      "centralMs": 7.565,
+      "centralCounts": [
+        9,
+        6,
+        7,
+        4,
+        2
+      ],
+      "units": 28,
+      "n": 5,
+      "leaves": 578,
+      "visited": 1508,
+      "ms": 7.04,
+      "plainMs": 13.331,
+      "nominalCost": 55064,
+      "nominalGap": 0,
+      "afterDrift": 8132,
+      "robustGap": 0,
+      "robustCost": 55202,
+      "counts": [
+        9,
+        2,
+        0,
+        15,
+        2
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 66,
+      "recipes": 22285,
+      "centralGap": 0,
+      "centralCost": 159394,
+      "centralMs": 5.816,
+      "centralCounts": [
+        20,
+        10,
+        16,
+        10
+      ],
+      "units": 56,
+      "n": 4,
+      "leaves": 2906,
+      "visited": 7693,
+      "ms": 7.508,
+      "plainMs": 29.929,
+      "nominalCost": 157962,
+      "nominalGap": 0,
+      "afterDrift": 0,
+      "robustGap": 0,
+      "robustCost": 157962,
+      "counts": [
+        26,
+        8,
+        10,
+        12
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 67,
+      "recipes": 17974,
+      "centralGap": 0,
+      "centralCost": 98062,
+      "centralMs": 3.746,
+      "centralCounts": [
+        11,
+        2,
+        10,
+        6,
+        3
+      ],
+      "units": 32,
+      "n": 5,
+      "leaves": 11,
+      "visited": 799,
+      "ms": 1.925,
+      "plainMs": 13.23,
+      "nominalCost": 74960,
+      "nominalGap": 0,
+      "afterDrift": 3204,
+      "robustGap": 0,
+      "robustCost": 75480,
+      "counts": [
+        1,
+        11,
+        1,
+        4,
+        15
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 68,
+      "recipes": 28806,
+      "centralGap": 0,
+      "centralCost": 156950,
+      "centralMs": 7.001,
+      "centralCounts": [
+        18,
+        11,
+        15,
+        11
+      ],
+      "units": 55,
+      "n": 4,
+      "leaves": 3556,
+      "visited": 6777,
+      "ms": 6.826,
+      "plainMs": 23.651,
+      "nominalCost": 142629,
+      "nominalGap": 0,
+      "afterDrift": 0,
+      "robustGap": 0,
+      "robustCost": 142629,
+      "counts": [
+        23,
+        0,
+        29,
+        3
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 69,
+      "recipes": 14200,
+      "centralGap": 0,
+      "centralCost": 76388,
+      "centralMs": 2.662,
+      "centralCounts": [
+        9,
+        5,
+        1,
+        5,
+        6
+      ],
+      "units": 26,
+      "n": 5,
+      "leaves": 71,
+      "visited": 1408,
+      "ms": 1.417,
+      "plainMs": 9.667,
+      "nominalCost": 63435,
+      "nominalGap": 0,
+      "afterDrift": 5162,
+      "robustGap": 0,
+      "robustCost": 64667,
+      "counts": [
+        1,
+        6,
+        1,
+        0,
+        18
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 70,
+      "recipes": 21198,
+      "centralGap": 400,
+      "centralCost": 148404,
+      "centralMs": 3.371,
+      "centralCounts": [
+        17,
+        11,
+        15,
+        11
+      ],
+      "units": 54,
+      "n": 4,
+      "leaves": 367,
+      "visited": 5399,
+      "ms": 3.528,
+      "plainMs": 17.479,
+      "nominalCost": 140231,
+      "nominalGap": 0,
+      "afterDrift": 0,
+      "robustGap": 0,
+      "robustCost": 140231,
+      "counts": [
+        12,
+        19,
+        2,
+        21
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 71,
+      "recipes": 19479,
+      "centralGap": 0,
+      "centralCost": 58920,
+      "centralMs": 5.324,
+      "centralCounts": [
+        10,
+        6,
+        7,
+        6,
+        1
+      ],
+      "units": 30,
+      "n": 5,
+      "leaves": 989,
+      "visited": 1266,
+      "ms": 1.459,
+      "plainMs": 16.974,
+      "nominalCost": 50640,
+      "nominalGap": 0,
+      "afterDrift": 7828,
+      "robustGap": 0,
+      "robustCost": 50754,
+      "counts": [
+        1,
+        7,
+        19,
+        2,
+        1
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "medium": [
+    {
+      "id": 0,
+      "recipes": 16271,
+      "centralGap": 0,
+      "centralCost": 120334,
+      "centralMs": 19.426,
+      "centralCounts": [
+        19,
+        8,
+        15,
+        9
+      ],
+      "units": 51,
+      "n": 4,
+      "leaves": 893,
+      "visited": 6335,
+      "ms": 36.526,
+      "plainMs": 47.652,
+      "nominalCost": 89919,
+      "nominalGap": 0,
+      "afterDrift": 11252,
+      "robustGap": 0,
+      "robustCost": 90604,
+      "counts": [
+        13,
+        20,
+        1,
+        17
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "recipes": 8524,
+      "centralGap": 0,
+      "centralCost": 63150,
+      "centralMs": 9.951,
+      "centralCounts": [
+        8,
+        2,
+        6,
+        6,
+        4
+      ],
+      "units": 26,
+      "n": 5,
+      "leaves": 320,
+      "visited": 7101,
+      "ms": 16.003,
+      "plainMs": 15.951,
+      "nominalCost": 58547,
+      "nominalGap": 0,
+      "afterDrift": 998,
+      "robustGap": 0,
+      "robustCost": 58985,
+      "counts": [
+        6,
+        2,
+        4,
+        7,
+        7
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "recipes": 16469,
+      "centralGap": 4112,
+      "centralCost": 152124,
+      "centralMs": 3.787,
+      "centralCounts": [
+        16,
+        10,
+        14,
+        10
+      ],
+      "units": 50,
+      "n": 4,
+      "leaves": 785,
+      "visited": 6555,
+      "ms": 11.388,
+      "plainMs": 24.086,
+      "nominalCost": 128132,
+      "nominalGap": 0,
+      "afterDrift": 2852,
+      "robustGap": 564,
+      "robustCost": 138202,
+      "counts": [
+        13,
+        14,
+        8,
+        15
+      ],
+      "gapByK": [
+        0,
+        564,
+        1844,
+        2466,
+        2466
+      ]
+    },
+    {
+      "id": 3,
+      "recipes": 25088,
+      "centralGap": 2038,
+      "centralCost": 84930,
+      "centralMs": 15.195,
+      "centralCounts": [
+        11,
+        6,
+        2,
+        6,
+        6
+      ],
+      "units": 31,
+      "n": 5,
+      "leaves": 292,
+      "visited": 8056,
+      "ms": 35.817,
+      "plainMs": 44.541,
+      "nominalCost": 84623,
+      "nominalGap": 0,
+      "afterDrift": 3540,
+      "robustGap": 202,
+      "robustCost": 89620,
+      "counts": [
+        11,
+        3,
+        7,
+        6,
+        4
+      ],
+      "gapByK": [
+        0,
+        202,
+        944,
+        1626,
+        1626,
+        1626
+      ]
+    },
+    {
+      "id": 4,
+      "recipes": 18541,
+      "centralGap": 0,
+      "centralCost": 149272,
+      "centralMs": 5.118,
+      "centralCounts": [
+        16,
+        10,
+        13,
+        11
+      ],
+      "units": 50,
+      "n": 4,
+      "leaves": 989,
+      "visited": 8447,
+      "ms": 11.975,
+      "plainMs": 36.293,
+      "nominalCost": 145045,
+      "nominalGap": 0,
+      "afterDrift": 13762,
+      "robustGap": 0,
+      "robustCost": 146384,
+      "counts": [
+        20,
+        9,
+        3,
+        18
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "recipes": 12119,
+      "centralGap": 655,
+      "centralCost": 70285,
+      "centralMs": 2.268,
+      "centralCounts": [
+        6,
+        5,
+        7,
+        5,
+        2
+      ],
+      "units": 25,
+      "n": 5,
+      "leaves": 52,
+      "visited": 7878,
+      "ms": 9.781,
+      "plainMs": 16.804,
+      "nominalCost": 68099,
+      "nominalGap": 0,
+      "afterDrift": 923,
+      "robustGap": 0,
+      "robustCost": 68859,
+      "counts": [
+        8,
+        1,
+        9,
+        5,
+        2
+      ],
+      "gapByK": [
+        0,
+        0,
+        687,
+        717,
+        783,
+        874
+      ]
+    },
+    {
+      "id": 6,
+      "recipes": 13699,
+      "centralGap": 296,
+      "centralCost": 130529,
+      "centralMs": 2.276,
+      "centralCounts": [
+        18,
+        8,
+        14,
+        9
+      ],
+      "units": 49,
+      "n": 4,
+      "leaves": 3968,
+      "visited": 7645,
+      "ms": 12.766,
+      "plainMs": 11.873,
+      "nominalCost": 120573,
+      "nominalGap": 0,
+      "afterDrift": 2370,
+      "robustGap": 0,
+      "robustCost": 125173,
+      "counts": [
+        13,
+        17,
+        3,
+        16
+      ],
+      "gapByK": [
+        0,
+        0,
+        230,
+        290,
+        350
+      ]
+    },
+    {
+      "id": 7,
+      "recipes": 19650,
+      "centralGap": 3160,
+      "centralCost": 55646,
+      "centralMs": 3.663,
+      "centralCounts": [
+        9,
+        0,
+        8,
+        6,
+        6
+      ],
+      "units": 29,
+      "n": 5,
+      "leaves": 109,
+      "visited": 15974,
+      "ms": 13.426,
+      "plainMs": 19.442,
+      "nominalCost": 56297,
+      "nominalGap": 0,
+      "afterDrift": 8471,
+      "robustGap": 1920,
+      "robustCost": 56852,
+      "counts": [
+        11,
+        0,
+        9,
+        7,
+        2
+      ],
+      "gapByK": [
+        0,
+        1920,
+        3476,
+        3484,
+        3491,
+        3492
+      ]
+    },
+    {
+      "id": 8,
+      "recipes": 12785,
+      "centralGap": 332,
+      "centralCost": 111573,
+      "centralMs": 2.305,
+      "centralCounts": [
+        16,
+        9,
+        14,
+        9
+      ],
+      "units": 48,
+      "n": 4,
+      "leaves": 501,
+      "visited": 6214,
+      "ms": 9.585,
+      "plainMs": 16.242,
+      "nominalCost": 94455,
+      "nominalGap": 0,
+      "afterDrift": 12600,
+      "robustGap": 0,
+      "robustCost": 99129,
+      "counts": [
+        18,
+        10,
+        3,
+        17
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 9,
+      "recipes": 35745,
+      "centralGap": 0,
+      "centralCost": 92279,
+      "centralMs": 6.615,
+      "centralCounts": [
+        12,
+        6,
+        1,
+        7,
+        7
+      ],
+      "units": 33,
+      "n": 5,
+      "leaves": 329,
+      "visited": 12088,
+      "ms": 22.983,
+      "plainMs": 40.642,
+      "nominalCost": 85754,
+      "nominalGap": 0,
+      "afterDrift": 5159,
+      "robustGap": 0,
+      "robustCost": 90126,
+      "counts": [
+        15,
+        1,
+        1,
+        6,
+        10
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "recipes": 37642,
+      "centralGap": 3496,
+      "centralCost": 172014,
+      "centralMs": 5.824,
+      "centralCounts": [
+        20,
+        13,
+        18,
+        13
+      ],
+      "units": 64,
+      "n": 4,
+      "leaves": 1010,
+      "visited": 15650,
+      "ms": 10.241,
+      "plainMs": 27.804,
+      "nominalCost": 161851,
+      "nominalGap": 0,
+      "afterDrift": 15628,
+      "robustGap": 332,
+      "robustCost": 165029,
+      "counts": [
+        25,
+        5,
+        17,
+        17
+      ],
+      "gapByK": [
+        0,
+        332,
+        2832,
+        2832,
+        2984
+      ]
+    },
+    {
+      "id": 11,
+      "recipes": 20435,
+      "centralGap": 3144,
+      "centralCost": 78848,
+      "centralMs": 3.669,
+      "centralCounts": [
+        2,
+        5,
+        8,
+        5,
+        7
+      ],
+      "units": 27,
+      "n": 5,
+      "leaves": 38,
+      "visited": 14012,
+      "ms": 6.204,
+      "plainMs": 19.694,
+      "nominalCost": 76328,
+      "nominalGap": 300,
+      "afterDrift": 4878,
+      "robustGap": 1616,
+      "robustCost": 77621,
+      "counts": [
+        2,
+        2,
+        7,
+        7,
+        9
+      ],
+      "gapByK": [
+        300,
+        1616,
+        2726,
+        2882,
+        2976,
+        2976
+      ]
+    },
+    {
+      "id": 12,
+      "recipes": 30510,
+      "centralGap": 0,
+      "centralCost": 153702,
+      "centralMs": 5.672,
+      "centralCounts": [
+        23,
+        11,
+        17,
+        12
+      ],
+      "units": 63,
+      "n": 4,
+      "leaves": 8029,
+      "visited": 16607,
+      "ms": 12.273,
+      "plainMs": 23.771,
+      "nominalCost": 144950,
+      "nominalGap": 0,
+      "afterDrift": 11798,
+      "robustGap": 0,
+      "robustCost": 149712,
+      "counts": [
+        28,
+        10,
+        13,
+        12
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 13,
+      "recipes": 23630,
+      "centralGap": 769,
+      "centralCost": 79291,
+      "centralMs": 4.234,
+      "centralCounts": [
+        10,
+        1,
+        8,
+        7,
+        5
+      ],
+      "units": 31,
+      "n": 5,
+      "leaves": 90,
+      "visited": 18275,
+      "ms": 13.811,
+      "plainMs": 24.335,
+      "nominalCost": 63294,
+      "nominalGap": 0,
+      "afterDrift": 1237,
+      "robustGap": 0,
+      "robustCost": 73078,
+      "counts": [
+        9,
+        1,
+        5,
+        10,
+        6
+      ],
+      "gapByK": [
+        0,
+        0,
+        1109,
+        1109,
+        1109,
+        1109
+      ]
+    },
+    {
+      "id": 14,
+      "recipes": 30484,
+      "centralGap": 4840,
+      "centralCost": 178760,
+      "centralMs": 6.357,
+      "centralCounts": [
+        20,
+        12,
+        18,
+        12
+      ],
+      "units": 62,
+      "n": 4,
+      "leaves": 982,
+      "visited": 14698,
+      "ms": 16.039,
+      "plainMs": 26.525,
+      "nominalCost": 168143,
+      "nominalGap": 0,
+      "afterDrift": 6428,
+      "robustGap": 1008,
+      "robustCost": 172066,
+      "counts": [
+        16,
+        14,
+        15,
+        17
+      ],
+      "gapByK": [
+        0,
+        1008,
+        3312,
+        3548,
+        3548
+      ]
+    },
+    {
+      "id": 15,
+      "recipes": 4760,
+      "centralGap": 2106,
+      "centralCost": 73038,
+      "centralMs": 0.942,
+      "centralCounts": [
+        9,
+        4,
+        2,
+        4,
+        6
+      ],
+      "units": 25,
+      "n": 5,
+      "leaves": 196,
+      "visited": 2406,
+      "ms": 7.951,
+      "plainMs": 10.262,
+      "nominalCost": 72784,
+      "nominalGap": 0,
+      "afterDrift": 1888,
+      "robustGap": 0,
+      "robustCost": 75603,
+      "counts": [
+        9,
+        4,
+        2,
+        7,
+        3
+      ],
+      "gapByK": [
+        0,
+        0,
+        736,
+        1334,
+        1334,
+        1334
+      ]
+    },
+    {
+      "id": 16,
+      "recipes": 26704,
+      "centralGap": 132,
+      "centralCost": 136739,
+      "centralMs": 4.381,
+      "centralCounts": [
+        19,
+        12,
+        18,
+        12
+      ],
+      "units": 61,
+      "n": 4,
+      "leaves": 1158,
+      "visited": 9528,
+      "ms": 8.171,
+      "plainMs": 23.885,
+      "nominalCost": 123961,
+      "nominalGap": 0,
+      "afterDrift": 12744,
+      "robustGap": 0,
+      "robustCost": 127294,
+      "counts": [
+        14,
+        22,
+        3,
+        22
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 17,
+      "recipes": 10516,
+      "centralGap": 1185,
+      "centralCost": 69781,
+      "centralMs": 1.961,
+      "centralCounts": [
+        7,
+        6,
+        8,
+        6,
+        2
+      ],
+      "units": 29,
+      "n": 5,
+      "leaves": 64,
+      "visited": 7249,
+      "ms": 5.212,
+      "plainMs": 12.003,
+      "nominalCost": 61993,
+      "nominalGap": 0,
+      "afterDrift": 4145,
+      "robustGap": 0,
+      "robustCost": 67807,
+      "counts": [
+        10,
+        3,
+        6,
+        8,
+        2
+      ],
+      "gapByK": [
+        0,
+        0,
+        727,
+        1007,
+        1007,
+        1007
+      ]
+    },
+    {
+      "id": 18,
+      "recipes": 23670,
+      "centralGap": 1206,
+      "centralCost": 140336,
+      "centralMs": 3.766,
+      "centralCounts": [
+        22,
+        10,
+        17,
+        11
+      ],
+      "units": 60,
+      "n": 4,
+      "leaves": 5448,
+      "visited": 11918,
+      "ms": 17.393,
+      "plainMs": 20.953,
+      "nominalCost": 132062,
+      "nominalGap": 0,
+      "afterDrift": 2752,
+      "robustGap": 0,
+      "robustCost": 135102,
+      "counts": [
+        25,
+        1,
+        27,
+        7
+      ],
+      "gapByK": [
+        0,
+        0,
+        258,
+        560,
+        560
+      ]
+    },
+    {
+      "id": 19,
+      "recipes": 50665,
+      "centralGap": 3824,
+      "centralCost": 84379,
+      "centralMs": 8.825,
+      "centralCounts": [
+        10,
+        7,
+        9,
+        7,
+        0
+      ],
+      "units": 33,
+      "n": 5,
+      "leaves": 210,
+      "visited": 35326,
+      "ms": 23.794,
+      "plainMs": 76.584,
+      "nominalCost": 77863,
+      "nominalGap": 0,
+      "afterDrift": 7707,
+      "robustGap": 2216,
+      "robustCost": 80385,
+      "counts": [
+        8,
+        8,
+        8,
+        9,
+        0
+      ],
+      "gapByK": [
+        0,
+        2216,
+        3624,
+        3624,
+        3624,
+        3731
+      ]
+    },
+    {
+      "id": 20,
+      "recipes": 24966,
+      "centralGap": 796,
+      "centralCost": 169378,
+      "centralMs": 6.671,
+      "centralCounts": [
+        19,
+        12,
+        16,
+        12
+      ],
+      "units": 59,
+      "n": 4,
+      "leaves": 6420,
+      "visited": 12352,
+      "ms": 10.418,
+      "plainMs": 26.732,
+      "nominalCost": 140435,
+      "nominalGap": 0,
+      "afterDrift": 6940,
+      "robustGap": 0,
+      "robustCost": 153870,
+      "counts": [
+        24,
+        2,
+        24,
+        9
+      ],
+      "gapByK": [
+        0,
+        0,
+        1178,
+        1178,
+        1178
+      ]
+    },
+    {
+      "id": 21,
+      "recipes": 19899,
+      "centralGap": 0,
+      "centralCost": 85696,
+      "centralMs": 3.687,
+      "centralCounts": [
+        10,
+        5,
+        5,
+        6,
+        1
+      ],
+      "units": 27,
+      "n": 5,
+      "leaves": 1127,
+      "visited": 10701,
+      "ms": 17.354,
+      "plainMs": 22.434,
+      "nominalCost": 74982,
+      "nominalGap": 0,
+      "afterDrift": 4529,
+      "robustGap": 0,
+      "robustCost": 80590,
+      "counts": [
+        8,
+        4,
+        6,
+        3,
+        6
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 22,
+      "recipes": 25296,
+      "centralGap": 2598,
+      "centralCost": 114303,
+      "centralMs": 5.225,
+      "centralCounts": [
+        19,
+        11,
+        17,
+        12
+      ],
+      "units": 59,
+      "n": 4,
+      "leaves": 1078,
+      "visited": 10247,
+      "ms": 7.026,
+      "plainMs": 20.99,
+      "nominalCost": 110264,
+      "nominalGap": 0,
+      "afterDrift": 4579,
+      "robustGap": 0,
+      "robustCost": 110828,
+      "counts": [
+        14,
+        22,
+        1,
+        22
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        34,
+        178
+      ]
+    },
+    {
+      "id": 23,
+      "recipes": 26825,
+      "centralGap": 2780,
+      "centralCost": 98525,
+      "centralMs": 5.891,
+      "centralCounts": [
+        8,
+        7,
+        8,
+        7,
+        2
+      ],
+      "units": 32,
+      "n": 5,
+      "leaves": 98,
+      "visited": 18965,
+      "ms": 10.844,
+      "plainMs": 26.15,
+      "nominalCost": 92158,
+      "nominalGap": 300,
+      "afterDrift": 8820,
+      "robustGap": 1850,
+      "robustCost": 95545,
+      "counts": [
+        11,
+        2,
+        10,
+        7,
+        2
+      ],
+      "gapByK": [
+        300,
+        1850,
+        2888,
+        2888,
+        2973,
+        3153
+      ]
+    },
+    {
+      "id": 24,
+      "recipes": 21396,
+      "centralGap": 0,
+      "centralCost": 116570,
+      "centralMs": 3.57,
+      "centralCounts": [
+        21,
+        10,
+        17,
+        10
+      ],
+      "units": 58,
+      "n": 4,
+      "leaves": 4884,
+      "visited": 9583,
+      "ms": 7.415,
+      "plainMs": 17.051,
+      "nominalCost": 101007,
+      "nominalGap": 0,
+      "afterDrift": 19168,
+      "robustGap": 0,
+      "robustCost": 105450,
+      "counts": [
+        25,
+        0,
+        27,
+        6
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 25,
+      "recipes": 10130,
+      "centralGap": 674,
+      "centralCost": 62244,
+      "centralMs": 1.902,
+      "centralCounts": [
+        8,
+        1,
+        6,
+        6,
+        5
+      ],
+      "units": 26,
+      "n": 5,
+      "leaves": 77,
+      "visited": 7589,
+      "ms": 6.327,
+      "plainMs": 10.933,
+      "nominalCost": 56260,
+      "nominalGap": 0,
+      "afterDrift": 3298,
+      "robustGap": 0,
+      "robustCost": 59541,
+      "counts": [
+        6,
+        1,
+        6,
+        7,
+        6
+      ],
+      "gapByK": [
+        0,
+        0,
+        330,
+        330,
+        330,
+        330
+      ]
+    },
+    {
+      "id": 26,
+      "recipes": 17614,
+      "centralGap": 3480,
+      "centralCost": 174634,
+      "centralMs": 2.779,
+      "centralCounts": [
+        19,
+        11,
+        15,
+        12
+      ],
+      "units": 57,
+      "n": 4,
+      "leaves": 748,
+      "visited": 8348,
+      "ms": 5.457,
+      "plainMs": 17.862,
+      "nominalCost": 155939,
+      "nominalGap": 0,
+      "afterDrift": 16266,
+      "robustGap": 650,
+      "robustCost": 169882,
+      "counts": [
+        19,
+        13,
+        8,
+        17
+      ],
+      "gapByK": [
+        0,
+        650,
+        2564,
+        2564,
+        2564
+      ]
+    },
+    {
+      "id": 27,
+      "recipes": 15878,
+      "centralGap": 2060,
+      "centralCost": 70757,
+      "centralMs": 3.016,
+      "centralCounts": [
+        11,
+        5,
+        6,
+        6,
+        2
+      ],
+      "units": 30,
+      "n": 5,
+      "leaves": 985,
+      "visited": 9506,
+      "ms": 9.44,
+      "plainMs": 24.433,
+      "nominalCost": 63451,
+      "nominalGap": 0,
+      "afterDrift": 1122,
+      "robustGap": 800,
+      "robustCost": 66343,
+      "counts": [
+        12,
+        1,
+        9,
+        5,
+        3
+      ],
+      "gapByK": [
+        0,
+        800,
+        1330,
+        1691,
+        1798,
+        1800
+      ]
+    },
+    {
+      "id": 28,
+      "recipes": 16920,
+      "centralGap": 840,
+      "centralCost": 151365,
+      "centralMs": 2.744,
+      "centralCounts": [
+        17,
+        12,
+        15,
+        12
+      ],
+      "units": 56,
+      "n": 4,
+      "leaves": 647,
+      "visited": 8428,
+      "ms": 4.946,
+      "plainMs": 12.709,
+      "nominalCost": 128926,
+      "nominalGap": 0,
+      "afterDrift": 7948,
+      "robustGap": 0,
+      "robustCost": 129455,
+      "counts": [
+        22,
+        11,
+        1,
+        22
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 29,
+      "recipes": 10373,
+      "centralGap": 840,
+      "centralCost": 71676,
+      "centralMs": 2.115,
+      "centralCounts": [
+        2,
+        4,
+        8,
+        4,
+        6
+      ],
+      "units": 24,
+      "n": 5,
+      "leaves": 26,
+      "visited": 7573,
+      "ms": 4.51,
+      "plainMs": 11.399,
+      "nominalCost": 70128,
+      "nominalGap": 0,
+      "afterDrift": 1316,
+      "robustGap": 0,
+      "robustCost": 70710,
+      "counts": [
+        2,
+        2,
+        8,
+        5,
+        7
+      ],
+      "gapByK": [
+        0,
+        0,
+        36,
+        36,
+        36,
+        82
+      ]
+    },
+    {
+      "id": 30,
+      "recipes": 21394,
+      "centralGap": 3420,
+      "centralCost": 148921,
+      "centralMs": 3.574,
+      "centralCounts": [
+        20,
+        9,
+        17,
+        9
+      ],
+      "units": 55,
+      "n": 4,
+      "leaves": 1084,
+      "visited": 10017,
+      "ms": 5.934,
+      "plainMs": 21.289,
+      "nominalCost": 121574,
+      "nominalGap": 0,
+      "afterDrift": 11882,
+      "robustGap": 0,
+      "robustCost": 125663,
+      "counts": [
+        24,
+        9,
+        3,
+        19
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 31,
+      "recipes": 14865,
+      "centralGap": 3014,
+      "centralCost": 70505,
+      "centralMs": 2.677,
+      "centralCounts": [
+        9,
+        2,
+        9,
+        5,
+        3
+      ],
+      "units": 28,
+      "n": 5,
+      "leaves": 62,
+      "visited": 10316,
+      "ms": 8.862,
+      "plainMs": 14.888,
+      "nominalCost": 66250,
+      "nominalGap": 0,
+      "afterDrift": 4045,
+      "robustGap": 1502,
+      "robustCost": 66367,
+      "counts": [
+        7,
+        2,
+        8,
+        7,
+        4
+      ],
+      "gapByK": [
+        0,
+        1502,
+        2352,
+        2706,
+        2706,
+        2706
+      ]
+    },
+    {
+      "id": 32,
+      "recipes": 16167,
+      "centralGap": 0,
+      "centralCost": 149418,
+      "centralMs": 2.925,
+      "centralCounts": [
+        18,
+        10,
+        16,
+        10
+      ],
+      "units": 54,
+      "n": 4,
+      "leaves": 715,
+      "visited": 5681,
+      "ms": 5.547,
+      "plainMs": 13.714,
+      "nominalCost": 135267,
+      "nominalGap": 0,
+      "afterDrift": 9319,
+      "robustGap": 0,
+      "robustCost": 138416,
+      "counts": [
+        13,
+        19,
+        5,
+        17
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 33,
+      "recipes": 22825,
+      "centralGap": 0,
+      "centralCost": 85651,
+      "centralMs": 4.085,
+      "centralCounts": [
+        12,
+        5,
+        0,
+        6,
+        9
+      ],
+      "units": 32,
+      "n": 5,
+      "leaves": 257,
+      "visited": 7202,
+      "ms": 7.156,
+      "plainMs": 25.118,
+      "nominalCost": 77686,
+      "nominalGap": 0,
+      "afterDrift": 1304,
+      "robustGap": 0,
+      "robustCost": 79583,
+      "counts": [
+        13,
+        2,
+        0,
+        3,
+        14
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 34,
+      "recipes": 19925,
+      "centralGap": 1940,
+      "centralCost": 127812,
+      "centralMs": 3.107,
+      "centralCounts": [
+        17,
+        10,
+        15,
+        11
+      ],
+      "units": 53,
+      "n": 4,
+      "leaves": 776,
+      "visited": 8397,
+      "ms": 5.743,
+      "plainMs": 16.052,
+      "nominalCost": 106102,
+      "nominalGap": 0,
+      "afterDrift": 12782,
+      "robustGap": 0,
+      "robustCost": 116514,
+      "counts": [
+        20,
+        7,
+        9,
+        17
+      ],
+      "gapByK": [
+        0,
+        0,
+        882,
+        882,
+        882
+      ]
+    },
+    {
+      "id": 35,
+      "recipes": 10415,
+      "centralGap": 2480,
+      "centralCost": 66752,
+      "centralMs": 2.135,
+      "centralCounts": [
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "units": 26,
+      "n": 5,
+      "leaves": 45,
+      "visited": 7736,
+      "ms": 4.036,
+      "plainMs": 11.798,
+      "nominalCost": 59762,
+      "nominalGap": 400,
+      "afterDrift": 1840,
+      "robustGap": 1716,
+      "robustCost": 64386,
+      "counts": [
+        8,
+        5,
+        3,
+        8,
+        2
+      ],
+      "gapByK": [
+        400,
+        1716,
+        2256,
+        2256,
+        2256,
+        2256
+      ]
+    },
+    {
+      "id": 36,
+      "recipes": 15535,
+      "centralGap": 0,
+      "centralCost": 156304,
+      "centralMs": 2.479,
+      "centralCounts": [
+        19,
+        9,
+        14,
+        10
+      ],
+      "units": 52,
+      "n": 4,
+      "leaves": 639,
+      "visited": 7626,
+      "ms": 4.715,
+      "plainMs": 12.444,
+      "nominalCost": 148636,
+      "nominalGap": 0,
+      "afterDrift": 8960,
+      "robustGap": 0,
+      "robustCost": 150226,
+      "counts": [
+        13,
+        15,
+        8,
+        16
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 37,
+      "recipes": 34525,
+      "centralGap": 636,
+      "centralCost": 69042,
+      "centralMs": 6.049,
+      "centralCounts": [
+        9,
+        0,
+        7,
+        7,
+        7
+      ],
+      "units": 30,
+      "n": 5,
+      "leaves": 80,
+      "visited": 23494,
+      "ms": 16.095,
+      "plainMs": 31.964,
+      "nominalCost": 56966,
+      "nominalGap": 0,
+      "afterDrift": 1382,
+      "robustGap": 0,
+      "robustCost": 60746,
+      "counts": [
+        7,
+        0,
+        3,
+        10,
+        10
+      ],
+      "gapByK": [
+        0,
+        0,
+        524,
+        752,
+        826,
+        826
+      ]
+    },
+    {
+      "id": 38,
+      "recipes": 12995,
+      "centralGap": 3794,
+      "centralCost": 136033,
+      "centralMs": 2.052,
+      "centralCounts": [
+        17,
+        9,
+        16,
+        9
+      ],
+      "units": 51,
+      "n": 4,
+      "leaves": 2860,
+      "visited": 6204,
+      "ms": 4.746,
+      "plainMs": 12.185,
+      "nominalCost": 125227,
+      "nominalGap": 0,
+      "afterDrift": 10350,
+      "robustGap": 794,
+      "robustCost": 136992,
+      "counts": [
+        17,
+        8,
+        13,
+        13
+      ],
+      "gapByK": [
+        0,
+        794,
+        2962,
+        2986,
+        3202
+      ]
+    },
+    {
+      "id": 39,
+      "recipes": 10586,
+      "centralGap": 1510,
+      "centralCost": 70868,
+      "centralMs": 2.239,
+      "centralCounts": [
+        9,
+        4,
+        2,
+        5,
+        4
+      ],
+      "units": 24,
+      "n": 5,
+      "leaves": 310,
+      "visited": 4133,
+      "ms": 4.768,
+      "plainMs": 11.548,
+      "nominalCost": 67174,
+      "nominalGap": 0,
+      "afterDrift": 788,
+      "robustGap": 510,
+      "robustCost": 68400,
+      "counts": [
+        7,
+        4,
+        2,
+        5,
+        6
+      ],
+      "gapByK": [
+        0,
+        510,
+        1152,
+        1930,
+        1930,
+        1930
+      ]
+    },
+    {
+      "id": 40,
+      "recipes": 15245,
+      "centralGap": 1328,
+      "centralCost": 143531,
+      "centralMs": 4.693,
+      "centralCounts": [
+        16,
+        9,
+        16,
+        9
+      ],
+      "units": 50,
+      "n": 4,
+      "leaves": 3267,
+      "visited": 7006,
+      "ms": 7.714,
+      "plainMs": 12.911,
+      "nominalCost": 132017,
+      "nominalGap": 0,
+      "afterDrift": 10402,
+      "robustGap": 0,
+      "robustCost": 139440,
+      "counts": [
+        19,
+        2,
+        19,
+        10
+      ],
+      "gapByK": [
+        0,
+        0,
+        416,
+        490,
+        490
+      ]
+    },
+    {
+      "id": 41,
+      "recipes": 27663,
+      "centralGap": 1224,
+      "centralCost": 61665,
+      "centralMs": 4.995,
+      "centralCounts": [
+        9,
+        6,
+        7,
+        6,
+        0
+      ],
+      "units": 28,
+      "n": 5,
+      "leaves": 66,
+      "visited": 21105,
+      "ms": 11.595,
+      "plainMs": 33.234,
+      "nominalCost": 48447,
+      "nominalGap": 0,
+      "afterDrift": 3532,
+      "robustGap": 28,
+      "robustCost": 61311,
+      "counts": [
+        11,
+        5,
+        4,
+        8,
+        0
+      ],
+      "gapByK": [
+        0,
+        28,
+        700,
+        700,
+        700,
+        700
+      ]
+    },
+    {
+      "id": 42,
+      "recipes": 17962,
+      "centralGap": 2388,
+      "centralCost": 119675,
+      "centralMs": 2.992,
+      "centralCounts": [
+        18,
+        9,
+        14,
+        9
+      ],
+      "units": 50,
+      "n": 4,
+      "leaves": 682,
+      "visited": 7385,
+      "ms": 5.456,
+      "plainMs": 15.057,
+      "nominalCost": 103448,
+      "nominalGap": 0,
+      "afterDrift": 1772,
+      "robustGap": 0,
+      "robustCost": 106788,
+      "counts": [
+        13,
+        16,
+        5,
+        16
+      ],
+      "gapByK": [
+        0,
+        0,
+        538,
+        796,
+        796
+      ]
+    },
+    {
+      "id": 43,
+      "recipes": 37071,
+      "centralGap": 3932,
+      "centralCost": 79755,
+      "centralMs": 12.14,
+      "centralCounts": [
+        10,
+        1,
+        9,
+        7,
+        6
+      ],
+      "units": 33,
+      "n": 5,
+      "leaves": 163,
+      "visited": 30092,
+      "ms": 24.081,
+      "plainMs": 38.409,
+      "nominalCost": 72999,
+      "nominalGap": 0,
+      "afterDrift": 3143,
+      "robustGap": 1688,
+      "robustCost": 73810,
+      "counts": [
+        8,
+        1,
+        6,
+        10,
+        8
+      ],
+      "gapByK": [
+        0,
+        1688,
+        1994,
+        2010,
+        2188,
+        2188
+      ]
+    },
+    {
+      "id": 44,
+      "recipes": 16330,
+      "centralGap": 400,
+      "centralCost": 120685,
+      "centralMs": 2.853,
+      "centralCounts": [
+        16,
+        10,
+        13,
+        10
+      ],
+      "units": 49,
+      "n": 4,
+      "leaves": 3754,
+      "visited": 7181,
+      "ms": 6.245,
+      "plainMs": 14.645,
+      "nominalCost": 118605,
+      "nominalGap": 0,
+      "afterDrift": 8448,
+      "robustGap": 0,
+      "robustCost": 118898,
+      "counts": [
+        20,
+        1,
+        23,
+        5
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 45,
+      "recipes": 12215,
+      "centralGap": 0,
+      "centralCost": 63921,
+      "centralMs": 3.705,
+      "centralCounts": [
+        10,
+        5,
+        4,
+        6,
+        2
+      ],
+      "units": 27,
+      "n": 5,
+      "leaves": 1016,
+      "visited": 7323,
+      "ms": 8.18,
+      "plainMs": 15.354,
+      "nominalCost": 54083,
+      "nominalGap": 0,
+      "afterDrift": 65,
+      "robustGap": 0,
+      "robustCost": 54139,
+      "counts": [
+        12,
+        1,
+        8,
+        2,
+        4
+      ],
+      "gapByK": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 46,
+      "recipes": 14943,
+      "centralGap": 2620,
+      "centralCost": 125177,
+      "centralMs": 3.24,
+      "centralCounts": [
+        15,
+        10,
+        13,
+        10
+      ],
+      "units": 48,
+      "n": 4,
+      "leaves": 3807,
+      "visited": 7958,
+      "ms": 9.041,
+      "plainMs": 18.007,
+      "nominalCost": 108907,
+      "nominalGap": 0,
+      "afterDrift": 7844,
+      "robustGap": 388,
+      "robustCost": 113343,
+      "counts": [
+        19,
+        1,
+        19,
+        9
+      ],
+      "gapByK": [
+        0,
+        388,
+        2250,
+        2485,
+        2564
+      ]
+    },
+    {
+      "id": 47,
+      "recipes": 26945,
+      "centralGap": 2620,
+      "centralCost": 76343,
+      "centralMs": 6.506,
+      "centralCounts": [
+        10,
+        6,
+        9,
+        6,
+        0
+      ],
+      "units": 31,
+      "n": 5,
+      "leaves": 77,
+      "visited": 21457,
+      "ms": 15.668,
+      "plainMs": 25.585,
+      "nominalCost": 66544,
+      "nominalGap": 400,
+      "afterDrift": 4192,
+      "robustGap": 1040,
+      "robustCost": 76383,
+      "counts": [
+        10,
+        5,
+        8,
+        8,
+        0
+      ],
+      "gapByK": [
+        400,
+        1040,
+        1800,
+        1800,
+        1800,
+        1800
+      ]
+    }
+  ]
+}
