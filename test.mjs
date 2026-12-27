@@ -133,3 +133,13 @@ test('reports bind labels, dimensions and manual trial', async () => {
   assert.equal(out.trial.shortfall, 17700)
   assert.throws(() => report(p, r, 8))
 })
+test('Basin narrative distinguishes first sieve from binding sieve', () => {
+  const stressed = audit(p, r.rows[0].counts, 1)
+  assert.equal(stressed.witness.index, 2)
+  assert.equal(stressed.witness.curve[0], 22300)
+  assert.equal(stressed.witness.curve[2], 74800)
+  assert.equal(r.rows[1].low[0], 32700)
+  const text = readFileSync('README.md', 'utf8')
+  for (const v of [stressed.witness.curve[0], stressed.witness.curve[2], r.rows[1].low[0]])
+    assert.equal(text.split(v / (100 * p.units) + '%').length, 3)
+})

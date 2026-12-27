@@ -1,8 +1,8 @@
 # SieveGuard
 
-[简体中文](#简体中文)
+[Open SieveGuard](https://loaff123.github.io/sieveguard/) · [简体中文](#简体中文)
 
-The cheapest trial blend in the Basin example costs $21.93 per dry tonne. If the crushed sand runs coarse, passing at 0.075 mm drops to 1.48% against a 3% minimum. Changing four feed settings to **39, 8, 29 and 24** keeps at least 3.27% passing when any one stockpile drifts within its stated range. The price rises to $24.705 per dry tonne.
+The cheapest trial blend in the Basin example costs $21.93 per dry tonne. If the crushed sand runs coarse, passing at 0.075 mm drops to 2.23% against a 3% minimum. The largest miss occurs at 0.3 mm, where 7.48% passes against a 9% minimum. Changing four feed settings to **39, 8, 29 and 24** keeps at least 3.27% passing at 0.075 mm when any one stockpile drifts within its stated range. The price rises to $24.705 per dry tonne.
 
 SieveGuard helps a materials lab screen aggregate blends before a trial. It finds the lowest price on a whole-unit grid for each number of stockpiles that may change together. If the target cannot be met, it reports the smallest possible shortfall and a set of curves that actually exposes the limit. You can also test a fixed blend. All calculations run on your device.
 
@@ -70,7 +70,7 @@ Use fresh output paths. The JS solver matched exhaustive scenario enumeration on
 
 ## 简体中文
 
-在模拟案例中，按标称值选出的最低成本方案每干吨成本为 21.93（示例价格以 \$ 表示）。若机制砂偏粗，0.075 毫米筛孔的通过率可降至 1.48%，低于 3% 的下限。改用 **39、8、29、24 份**，每干吨成本变为 24.705，同一筛孔在任一料堆偏移时仍至少有 3.27% 通过。
+在模拟案例中，按标称值选出的最低成本方案每干吨成本为 21.93（示例价格以 \$ 表示）。若机制砂偏粗，0.075 毫米筛孔的通过率可降至 2.23%，低于 3% 的下限。偏差最大的筛孔为 0.3 毫米，通过率为 7.48%，下限为 9%。改用 **39、8、29、24 份**，每干吨成本变为 24.705，任一料堆在设定范围内偏移时，0.075 毫米筛孔的通过率仍至少为 3.27%。
 
 使用 Node 24 运行 `node cli.mjs demo` 即可离线试算。网页可通过 `python3 -m http.server 8046 --bind 127.0.0.1` 启动，打开 http://127.0.0.1:8046/ 后切换简体中文。
 
